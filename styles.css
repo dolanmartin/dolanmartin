@@ -1,10 +1,17 @@
 body {
 	
-	background-color: #f9f9f9; font-family: "Courier New", Courier, monospace;
+	background-color: #1e1b4b; font-family: "courier new", courier, monospace;
 	
 }
 
-p{font-size:1em;}
+p{color: #FAF0E6;
+font-size: .9em;
+line-height: 1.3em;
+margin-top:.2em;
+margin-bottom:.2em;}
+
+a {color: #FAF0E6;
+}
 
 .tab { margin-left: 40px; }
 
@@ -15,7 +22,7 @@ p{font-size:1em;}
 	Body {
 		margin-top: 40px;
 		margin-left: 15%;
-		margin-right: 45%;
+		margin-right: 55%;
 		margin-bottom: 40px;
 	}
        
@@ -25,7 +32,7 @@ p{font-size:1em;}
    
 	Body {
 		margin-left: 8%;
-		margin-right: 8%;
+		margin-right: 25%;
 		margin-bottom: 40px;
 		margin-top: 40px;
 	}
